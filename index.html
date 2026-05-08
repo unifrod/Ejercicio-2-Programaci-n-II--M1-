@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Películas</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0d0d0d;
+      color: #e0e0e0;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      background: linear-gradient(90deg, #f5c518, #ff6b35);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .peliculas-lista {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .pelicula-card {
+      background: #1a1a1a;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .pelicula-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 25px rgba(245, 197, 24, 0.15);
+    }
+
+    .pelicula-portada {
+      width: 180px;
+      min-width: 180px;
+      height: 270px;
+      overflow: hidden;
+    }
+
+    .pelicula-portada img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pelicula-info {
+      padding: 1.5rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .pelicula-info h2 {
+      font-size: 1.5rem;
+      color: #f5c518;
+      margin-bottom: 0.2rem;
+    }
+
+    .pelicula-info .titulo-original {
+      font-size: 0.9rem;
+      color: #888;
+      font-style: italic;
+    }
+
+    .info-row {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .info-label {
+      font-weight: 600;
+      color: #aaa;
+      min-width: 70px;
+    }
+
+    .info-value {
+      color: #e0e0e0;
+    }
+
+    .genero-tag {
+      display: inline-block;
+      background: #2a2a2a;
+      color: #f5c518;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      margin-right: 0.3rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Lista de Películas</h1>
+
+  <div class="peliculas-lista">
+
+    <div class="pelicula-card">
+      <div class="pelicula-portada">
+        <img src="static/FLOW.jpg" alt="FLOW">
+      </div>
+      <div class="pelicula-info">
+        <h2>FLOW</h2>
+        <span class="titulo-original">Título original: Flow</span>
+        <div class="info-row">
+          <span class="info-label">Género:</span>
+          <div class="info-value">
+            <span class="genero-tag">Animación</span>
+            <span class="genero-tag">Aventura</span>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-label">País:</span>
+          <span class="info-value">Letonia (coproducción con Bélgica y Francia)</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Año:</span>
+          <span class="info-value">2024</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pelicula-card">
+      <div class="pelicula-portada">
+        <img src="static/HARUYELREINODELOSGATOS.jpg" alt="Haru y el Reino de los Gatos">
+      </div>
+      <div class="pelicula-info">
+        <h2>HARU Y EL REINO DE LOS GATOS</h2>
+        <span class="titulo-original">Título original: Kaze no tani no Nausicaä</span>
+        <div class="info-row">
+          <span class="info-label">Género:</span>
+          <div class="info-value">
+            <span class="genero-tag">Animación</span>
+            <span class="genero-tag">Fantasía</span>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-label">País:</span>
+          <span class="info-value">Japón</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Año:</span>
+          <span class="info-value">2002</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pelicula-card">
+      <div class="pelicula-portada">
+        <img src="static/ISLADEPERROS.jpg" alt="Isla de Perros">
+      </div>
+      <div class="pelicula-info">
+        <h2>ISLA DE PERROS</h2>
+        <span class="titulo-original">Título original: Isle of Dogs</span>
+        <div class="info-row">
+          <span class="info-label">Género:</span>
+          <div class="info-value">
+            <span class="genero-tag">Animación</span>
+            <span class="genero-tag">Aventura</span>
+            <span class="genero-tag">Comedia</span>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-label">País:</span>
+          <span class="info-value">Estados Unidos (coproducción con Reino Unido, Alemania y Japón)</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Año:</span>
+          <span class="info-value">2018</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pelicula-card">
+      <div class="pelicula-portada">
+        <img src="static/KUNFUPANDA2.jpg" alt="Kung Fu Panda 2">
+      </div>
+      <div class="pelicula-info">
+        <h2>KUNG FU PANDA 2</h2>
+        <span class="titulo-original">Título original: Kung Fu Panda 2</span>
+        <div class="info-row">
+          <span class="info-label">Género:</span>
+          <div class="info-value">
+            <span class="genero-tag">Animación</span>
+            <span class="genero-tag">Acción</span>
+            <span class="genero-tag">Aventura</span>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-label">País:</span>
+          <span class="info-value">Estados Unidos</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Año:</span>
+          <span class="info-value">2011</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pelicula-card">
+      <div class="pelicula-portada">
+        <img src="static/MOULINROUGE.jpg" alt="Moulin Rouge">
+      </div>
+      <div class="pelicula-info">
+        <h2>MOULIN ROUGE</h2>
+        <span class="titulo-original">Título original: Moulin Rouge!</span>
+        <div class="info-row">
+          <span class="info-label">Género:</span>
+          <div class="info-value">
+            <span class="genero-tag">Musical</span>
+            <span class="genero-tag">Romance</span>
+            <span class="genero-tag">Drama</span>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-label">País:</span>
+          <span class="info-value">Estados Unidos (coproducción con Australia y Reino Unido)</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Año:</span>
+          <span class="info-value">2001</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
